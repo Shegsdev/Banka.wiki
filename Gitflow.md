@@ -23,7 +23,7 @@ After cloning the repo, cd into it and run "npm run dev".
 Use Postman to test the endpoint above
 NB: Request body are {email and password}
 
-Any background context you want to provided?
+Any background context you want to provide?
 NA
 
 What are the relevant pivotal tracker stories?
